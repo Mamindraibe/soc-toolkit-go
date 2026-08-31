@@ -19,3 +19,7 @@
 # IDE
 .vscode/
 .idea/
+
+# Fichiers Logs
+*.log
+*.csv
