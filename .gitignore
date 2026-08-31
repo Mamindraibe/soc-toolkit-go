@@ -1,0 +1,21 @@
+# Binaires compilés
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Fichiers de test
+*.test
+
+# Sorties de couverture
+*.out
+
+# Fichiers d'environnement / secrets
+.env
+*.local
+
+# IDE
+.vscode/
+.idea/
